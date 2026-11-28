@@ -1,4 +1,81 @@
 - commits:
+    - subject: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+      hash: 4cc67662b21754c50a41c54660f92eac137393ff
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+        changelog-entry: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "hostapp-update-hooks: replace rollback identification with variable"
+              hash: d41bfb05723f6dd883b61a5d1b0583fbc20b63a8
+              body: >
+                The secure boot hook read the rollback-health ActiveState to
+                detect
+
+                a rollback. The unit reads activating during a rollback and
+                always active
+
+                after a commit.
+
+
+                Such guard lets a rollback queue a dbx update and skips the db
+                append on a
+
+                second HUP in the same boot bricking the device.
+
+
+                rollback-health now sets `ROLLBACK=1` when it runs the old
+                hooks. The
+
+                hook defaults to the forward path and logs the decision.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "tests: hup: capture hostapp-update stderr in the log"
+              hash: 8ae8c4e2de48edc2eae7d710f9c617cac2fea8d6
+              body: >
+                hostapp-update logs to stderr and leviathan returns stdout only,
+                so
+
+                the archived `hup.log` has always been empty.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+          version: meta-balena-9.1.5
+          title: ""
+          date: 2026-11-28T19:37:58.248Z
+        - commits:
+            - subject: "balena-image-initramfs: Double the size of the initramfs"
+              hash: 073f02e8b569cae6d060bcc1ba59c5ba6e260f9d
+              body: >
+                We now have more than doubled the boot partition size, from 40
+                MiB to 100 MiB,
+
+                so we can follow suite and increase the default initramfs size.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Florin Sarbu <florin@balena.io>
+                signed-off-by: Florin Sarbu <florin@balena.io>
+              author: Florin Sarbu
+              nested: []
+          version: meta-balena-9.1.4
+          title: ""
+          date: 2026-11-28T04:59:07.226Z
+  version: 9.1.5
+  title: ""
+  date: 2026-11-28T22:25:29.245Z
+- commits:
     - subject: Update layers/meta-balena to 6be8de835e4262e4cc81d7d95bee76813810f413
       hash: a3a185ef91b64dc4977df5e0519e187542e006c0
       body: Update layers/meta-balena
