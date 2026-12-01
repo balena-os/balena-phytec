@@ -1,4 +1,57 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4
+      hash: 60d7003734abfd59c0bb228de3bc453d2df1972b
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4
+        changelog-entry: Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update @balena/contrato to ^0.18.0
+              hash: 5910876d512b9ac22f62424b8142a98288e46e4e
+              body: |
+                Update @balena/contrato from 0.6.5 to 0.18.3
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.6
+          title: ""
+          date: 2026-11-30T15:06:10.461Z
+        - commits:
+            - subject: Change CLI channel to os-profiles-with-runtimes
+              hash: 85596207aca5072bc955d6a6b914c4fc02526847
+              body: >
+                This branch contains support for both profiles and custom
+                container runtimes via the CLI, which are needed to deploy OS
+                Blocks.
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: Kyle Harding
+              nested: []
+          version: balena-yocto-scripts-1.44.5
+          title: ""
+          date: 2026-11-27T17:43:30.263Z
+        - commits:
+            - subject: Update ubuntu:22.04 Docker digest to b000e69
+              hash: c14fb3244cd21272fd6b8f705e3f5a97a2b50f08
+              body: |
+                Update ubuntu
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.4
+          title: ""
+          date: 2026-11-27T07:27:22.474Z
+  version: 9.2.0+rev1
+  title: ""
+  date: 2026-12-01T00:07:23.542Z
+- commits:
     - subject: Update layers/meta-balena to 5592091f1cf5ba2aa8c6f95c38a668c82881ca05
       hash: 17242d9f7a280031940730d3d187d4dd40ed1488
       body: Update layers/meta-balena

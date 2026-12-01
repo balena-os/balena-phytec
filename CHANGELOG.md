@@ -1,6 +1,31 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.2.0+rev1
+## (2026-12-01)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.44.6
+> ### (Invalid date)
+> 
+> * Update @balena/contrato to ^0.18.0 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.5
+> ### (2026-11-27)
+> 
+> * Change CLI channel to os-profiles-with-runtimes [Kyle Harding]
+> 
+> ## balena-yocto-scripts-1.44.4
+> ### (2026-11-27)
+> 
+> * Update ubuntu:22.04 Docker digest to b000e69 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.2.0
 ## (2026-11-30)
 
