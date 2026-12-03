@@ -1,6 +1,26 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.2.0+rev3
+## (2026-12-03)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 763a402476ad3c66628e43c4982a30a39ce7a8aa [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.44.10
+> ### (2026-12-03)
+> 
+> * Update @balena/contrato to ^0.18.5 [guille-vega]
+> 
+> ## balena-yocto-scripts-1.44.9
+> ### (2026-12-02)
+> 
+> * Update balena-io/balena-cli to v25.3.1 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.2.0+rev2
 ## (2026-12-02)
 
