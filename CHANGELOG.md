@@ -1,6 +1,26 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.3
+## (2026-12-17)
+
+
+<details>
+<summary> Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.3
+> ### (2026-12-16)
+> 
+> * Update balena-engine to mlkem768 version [Harald Fischer]
+> 
+> ## meta-balena-9.4.2
+> ### (2026-12-16)
+> 
+> * test/os: Adapt Beaglebone overlay test to new way of loading dtb overlays [Florin Sarbu]
+> 
+
+</details>
+
 # v9.4.1+rev1
 ## (2026-12-17)
 
