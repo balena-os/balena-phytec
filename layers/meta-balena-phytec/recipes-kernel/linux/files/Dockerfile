@@ -1,4 +1,4 @@
-FROM balenalib/intel-nuc-debian:buster-20210705
+FROM balenalib/intel-nuc-debian:buster-20210705@sha256:556595a9eac69665a79c6dda2fb7a0411b73a894265dfb8d4b5eac7d352838a7
 
 # Debian Buster is EOL: its packages were pulled from the live deb.debian.org/
 # security.debian.org mirrors and only remain on archive.debian.org, whose
