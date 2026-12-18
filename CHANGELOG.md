@@ -1,6 +1,11 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.3+rev1
+## (2026-12-18)
+
+* Update balenalib/intel-nuc-debian [balena-renovate[bot]]
+
 # v9.4.3
 ## (2026-12-17)
 

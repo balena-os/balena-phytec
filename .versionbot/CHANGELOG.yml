@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balenalib/intel-nuc-debian
+      hash: 22f7110e0ce1b35c261cc04d52478e3aa2be063c
+      body: Update balenalib/intel-nuc-debian
+      footer:
+        Changelog-entry: Update balenalib/intel-nuc-debian
+        changelog-entry: Update balenalib/intel-nuc-debian
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.4.3+rev1
+  title: ""
+  date: 2026-12-18T15:54:32.483Z
+- commits:
     - subject: Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425
       hash: 4262e4551e561f540f5bae1a2bbdbbd2c6da73f6
       body: Update layers/meta-balena
