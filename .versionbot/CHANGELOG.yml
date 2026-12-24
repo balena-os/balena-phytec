@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 7f2bff806127d9c41fe4ffe81426c11f64b38897
+      hash: 8b4a90b7bd9ea376b4f9eac2a9e83bfd116ff6eb
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 7f2bff806127d9c41fe4ffe81426c11f64b38897
+        changelog-entry: Update balena-yocto-scripts to 7f2bff806127d9c41fe4ffe81426c11f64b38897
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update BALENA_CLI_VERSION to v26.1.1
+              hash: 01ca254c36020bd9404e2ff74b549e6fdf684b91
+              body: >
+                This version includes support for profiles on `balena-deploy`
+                and  runtime property parsing.
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: Kyle Harding
+              nested: []
+          version: balena-yocto-scripts-1.45.2
+          title: ""
+          date: 2026-12-24T15:08:02.106Z
+  version: 9.4.4+rev2
+  title: ""
+  date: 2026-12-24T18:32:27.492Z
+- commits:
     - subject: Update balena-yocto-scripts to 1ddf6d9da221f865cbd5c06316c102dc12d9c562
       hash: a7414c125a571a79f79d8b433c41c1a4ac56fba4
       body: Update balena-yocto-scripts
