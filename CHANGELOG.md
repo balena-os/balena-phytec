@@ -1,6 +1,23 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.8
+## (2026-12-29)
+
+
+<details>
+<summary> Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.8
+> ### (2026-12-29)
+> 
+> * fix verification of KERNEL_CERT during flashing [Yann CARDAILLAC]
+> 
+
+</details>
+
+* Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166 [balena-renovate[bot]]
+
 # v9.4.7
 ## (2026-12-24)
 
